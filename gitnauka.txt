@@ -12,4 +12,5 @@ git commit -m "Krótki opis zmian" //zapisuje zmiany z komentarzem, zapis na moi
 git branch // sprawdza na jakim jestem branchu
 git fetch // Pobiera informacje o nowościach. Twoje pliki się nie zmieniają.
 git log --oneline HEAD..origin/main //Pokazuje commity, które są na głównej gałęzi na serwerze, a których Twoja gałąź jeszcze nie ma. Jeśli nic się nie wyświetli, nie ma nowości.
-git merge origin/main // Jeśli coś jest i chcesz to mieć u siebie, dołącza te zmiany do Twojej gałęzi. Wcześniej zacommituj swoją pracę.
+git merge origin/main // Jeśli coś jest i chcesz to mieć u siebie, dołącza te zmiany do Twojej gałęzi. Wcześniej zacommituj swoją pracę. 
+  
