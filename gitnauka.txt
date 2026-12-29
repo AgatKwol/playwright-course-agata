@@ -1,0 +1,16 @@
+git status
+git config --global user.name "Jan Kowalski"
+git switch -c feature/moja-zmiana
+
+        git switch -c nazwa //utworzyć nową gałąź i przejść na nią	
+            git checkout -b nazwa // starszy odpowiednik
+        git switch nazwa // przejść na istniejącą gałąź
+            git checkout nazwa // starszy odpowiednik
+git diff
+git add . //Wybiera do zapisania zmiany z bieżącego folderu, jesli chcesz konkretny plik to git add <nazwa pliku>
+git commit -m "Krótki opis zmian" //zapisuje zmiany z komentarzem, zapis na moim branchu
+git branch // sprawdza na jakim jestem branchu
+git fetch // Pobiera informacje o nowościach. Twoje pliki się nie zmieniają.
+git log --oneline HEAD..origin/main //Pokazuje commity, które są na głównej gałęzi na serwerze, a których Twoja gałąź jeszcze nie ma. Jeśli nic się nie wyświetli, nie ma nowości.
+git merge origin/main // Jeśli coś jest i chcesz to mieć u siebie, dołącza te zmiany do Twojej gałęzi. Wcześniej zacommituj swoją pracę. 
+  
